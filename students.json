@@ -1,0 +1,7 @@
+[
+  { "name": "Sathik", "rollNo": 1, "department": "CSE", "marks": 85 },
+  { "name": "Mottu", "rollNo": 2, "department": "ECE", "marks": 78 },
+  { "name": "Sundalpandi", "rollNo": 3, "department": "MECH", "marks": 88 },
+  { "name": "Sarrooo", "rollNo": 4, "department": "CSE", "marks": 92 },
+  { "name": "Samathanam", "rollNo": 5, "department": "ECE", "marks": 80 }
+]
